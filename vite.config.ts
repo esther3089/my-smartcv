@@ -8,5 +8,5 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: '/my-smartcv/', // Exact repository base path for GitHub Pages
+  base: './', // Relative base works on both esther3089.github.io and subpaths
 })
