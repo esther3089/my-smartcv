@@ -4,9 +4,13 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/my-smartcv/',
   plugins: [
     react(),
     tailwindcss(),
   ],
-  base: './', // Relative base works on both esther3089.github.io and subpaths
+  server: {
+    port: 5173,
+    host: true
+  }
 })
