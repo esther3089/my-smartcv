@@ -8,5 +8,5 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: './', // Ensures relative assets work on GitHub Pages
+  base: '/my-smartcv/', // Exact repository base path for GitHub Pages
 })
